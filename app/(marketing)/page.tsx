@@ -1,3 +1,4 @@
+import SchoolProducts from "./SchoolProducts";
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -286,7 +287,7 @@ export default async function MarketingLandingPage() {
 
       {/* 1. Header */}
       <header className="sticky top-0 z-40 border-b border-white/15 bg-brand-blue text-white shadow-sm">
-        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
+        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-2 sm:px-4">
           <div className="flex items-center gap-3">
             <Link href="/" className="flex items-center gap-2">
               <Image
@@ -297,7 +298,7 @@ export default async function MarketingLandingPage() {
                 priority
                 className="h-8 w-8 shrink-0"
               />
-              <span className="text-base font-bold tracking-tight text-white">
+              <span className="hidden min-[440px]:inline text-base font-bold tracking-tight text-white">
                 GateSathi
               </span>
             </Link>
@@ -309,6 +310,7 @@ export default async function MarketingLandingPage() {
             </span>
           </div>
 
+          <SchoolProducts hi={isHi} gate />
           <div className="flex items-center gap-2">
             <LanguageToggle onBrandBlue />
             <Link
